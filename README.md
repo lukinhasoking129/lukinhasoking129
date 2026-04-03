@@ -2,7 +2,6 @@
 
 🎓 Estudante de Ciência da Computação na UNIP  
 💻 Focado em desenvolvimento de software  
-🚀 Em busca da primeira oportunidade na área de tecnologia  
 
 ---
 
