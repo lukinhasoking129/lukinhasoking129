@@ -2,6 +2,7 @@
 
 🎓 Estudante de Ciência da Computação na UNIP  
 💻 Focado em desenvolvimento de software  
+💼 Desenvolvedor Júnior na Sisvetor  
 
 ---
 
@@ -49,7 +50,7 @@ Tenho interesse em criar soluções práticas e evoluir constantemente na área 
 
 ## ⚡ Objetivo
 
-Conseguir minha primeira oportunidade na área de tecnologia, aplicar meus conhecimentos na prática e crescer profissionalmente como desenvolvedor.
+Desenvolver minha carreira na área de desenvolvimento de software, evoluindo tecnicamente, adquirindo experiência prática e contribuindo com soluções que gerem valor para usuários e empresas.
 
 <!--
 **lukinhasoking129/lukinhasoking129** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
