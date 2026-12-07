@@ -1,68 +1,23 @@
-# 👨‍💻 Lucas Ramos
+# Hi, I'm Lucas 👋
 
-🎓 Estudante de Ciência da Computação na UNIP  
-💻 Focado em desenvolvimento de software  
-💼 Desenvolvedor Júnior na Sisvetor  
+**Software Developer | Oracle PL/SQL & APEX** · Computer Science student at Universidade Paulista (UNIP) · Brazil (UTC-3)
 
----
+I work as a Junior Software Developer at Sisvetor, building Oracle APEX pages and the PL/SQL behind them for clients' production systems, fully remote. Outside work, I learn by building my own projects.
 
-## 🧠 Sobre mim
+## 🛠️ Tech
+**Daily use:** PL/SQL · SQL · Oracle Database · Oracle APEX · JavaScript · HTML · CSS · JasperReports
+**Also worked with:** Python · C# · Java · Kotlin · Unity · Git
 
-Sou estudante de Ciência da Computação, atualmente aprendendo lógica de programação e desenvolvimento web.  
-Tenho interesse em criar soluções práticas e evoluir constantemente na área de tecnologia.
+## 🚀 Projects
+| Project | What it is | Stack |
+|---|---|---|
+| Jarvis *(private)* | Personal AI assistant with long-term memory, running on local LLMs | Python, Electron |
+| [InfiniteGacha](https://github.com/lukinhasoking129/InfiniteGacha) | Strategy game with a gacha system, rarity tiers and an in-game economy | C#, Unity |
+| [RSA-Inspired-Cryptograph](https://github.com/lukinhasoking129/RSA-Inspired-Cryptograph) | Educational RSA-style key generation, encryption and decryption | Python |
+| [Calculadora-Ohm](https://github.com/lukinhasoking129/Calculadora-Ohm) | Ohm's law calculator | Kotlin |
+| [Descarte-Quimico](https://github.com/lukinhasoking129/Descarte-Quimico) | Website about the safe disposal of chemicals | HTML, CSS |
 
----
+🔜 Coming soon: an Oracle APEX demo app.
 
-## 🚀 Tecnologias e Ferramentas
-
-💻 Em aprendizado:
-- HTML
-- CSS
-- JavaScript
-- Java
-- SQL
-- Python
-- C#
-- Lógica de Programação
-
----
-
-## 📌 Projetos
-
-- 🌐 Site sobre Lei de Ohm  
-- ♻️ Projeto sobre descarte de produtos químicos
-- 🔐 Criptografia Assimétrica Inspirada em RSA
-
----
-
-## Em Andamento
-
-- Infinity Gacha(Jogo na Unity)
-- Minijogo Top Down Shooter em Java
-- Jogo em HTML
-
-## 📫 Contato
-
-📧 Email: lucasramos1225@hotmail.com
-💼 LinkedIn: [(https://www.linkedin.com/in/lucas-ramos-205479317?)]
-
----
-
-## ⚡ Objetivo
-
-Desenvolver minha carreira na área de desenvolvimento de software, evoluindo tecnicamente, adquirindo experiência prática e contribuindo com soluções que gerem valor para usuários e empresas.
-
-<!--
-**lukinhasoking129/lukinhasoking129** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/lucas-ramos-205479317/)
